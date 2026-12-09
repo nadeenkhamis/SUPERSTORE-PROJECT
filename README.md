@@ -1,6 +1,6 @@
 # 📊 Superstore Sales Analysis — Project 1
 
-![Superstore Sales Dashboard](./image_ed7742.png)
+![Superstore Sales Dashboard](image.png)
 
 ## 📌 Project Overview
 This project analyzes **Superstore** sales data across **2025 and 2026**, covering the end-to-end data analytics workflow—from raw data cleaning and preprocessing to building an interactive Excel Dashboard and an Executive Summary to support data-driven decision-making.
@@ -35,8 +35,9 @@ Based on the cleaned dataset and interactive dashboard:
 ---
 
 ## 📂 Repository Structure
-* `PROJECT 1 FINAL.xlsx`: Master workbook containing Raw Data, Clean Data, Pivot Tables, Dashboard, and Executive Summary.
+* `DATASETT.xlsx`: Raw Data before cleaning and data preparation.
+* `PROJECT.xlsx`: Master workbook containing Raw Data, Clean Data, Pivot Tables, Dashboard, and Executive Summary.
 * `README.md`: Main project overview and key findings.
 * `EXECUTIVE_SUMMARY.md`: High-level business summary and strategic recommendations for stakeholders.
 * `DOCUMENTATION.md`: Step-by-step technical documentation of the data cleaning process.
-* `image_ed7742.png`: Final dashboard preview image.
+* `image.png`: Final dashboard preview image.
